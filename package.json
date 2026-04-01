@@ -1,0 +1,27 @@
+{
+  "name": "tscheck",
+  "version": "1.0.0",
+  "description": "Quick TypeScript project health checker — score, grade, and actionable fixes in one command.",
+  "main": "dist/index.js",
+  "bin": {
+    "tscheck": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "checker",
+    "lint",
+    "tsconfig",
+    "health"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
